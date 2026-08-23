@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Categories on Luna Historie Gallery</title>
+		<link>https://lunahistorie.github.io/gallery/categories/</link>
+		<description>Recent content in Categories on Luna Historie Gallery</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 22 Aug 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://lunahistorie.github.io/gallery/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Art</title>
+				<link>https://lunahistorie.github.io/gallery/categories/art/</link>
+				<pubDate>Sat, 22 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/categories/art/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Poster</title>
+				<link>https://lunahistorie.github.io/gallery/categories/poster/</link>
+				<pubDate>Sat, 22 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/categories/poster/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Article</title>
+				<link>https://lunahistorie.github.io/gallery/categories/article/</link>
+				<pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/categories/article/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Mascot</title>
+				<link>https://lunahistorie.github.io/gallery/categories/mascot/</link>
+				<pubDate>Thu, 06 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/categories/mascot/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

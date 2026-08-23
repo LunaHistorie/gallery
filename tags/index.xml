@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tags on Luna Historie Gallery</title>
+		<link>https://lunahistorie.github.io/gallery/tags/</link>
+		<description>Recent content in Tags on Luna Historie Gallery</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 22 Aug 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://lunahistorie.github.io/gallery/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Digital Art</title>
+				<link>https://lunahistorie.github.io/gallery/tags/digital-art/</link>
+				<pubDate>Sat, 22 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/tags/digital-art/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Indonesia</title>
+				<link>https://lunahistorie.github.io/gallery/tags/indonesia/</link>
+				<pubDate>Sat, 22 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/tags/indonesia/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Poster</title>
+				<link>https://lunahistorie.github.io/gallery/tags/poster/</link>
+				<pubDate>Sat, 22 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/tags/poster/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Article</title>
+				<link>https://lunahistorie.github.io/gallery/tags/article/</link>
+				<pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/tags/article/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Carousel Design</title>
+				<link>https://lunahistorie.github.io/gallery/tags/carousel-design/</link>
+				<pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/tags/carousel-design/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Digital Design</title>
+				<link>https://lunahistorie.github.io/gallery/tags/digital-design/</link>
+				<pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/tags/digital-design/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Art</title>
+				<link>https://lunahistorie.github.io/gallery/tags/art/</link>
+				<pubDate>Thu, 06 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/tags/art/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Character Design</title>
+				<link>https://lunahistorie.github.io/gallery/tags/character-design/</link>
+				<pubDate>Thu, 06 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/tags/character-design/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Mascot</title>
+				<link>https://lunahistorie.github.io/gallery/tags/mascot/</link>
+				<pubDate>Thu, 06 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/tags/mascot/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>
