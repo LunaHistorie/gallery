@@ -1,0 +1,21 @@
+{{ $u := urls.Parse .Destination }}
+{{ $r := "" }}
+{{ $title := .Title }}
+{{ $alt := .PlainText }}
+{{ if not $u.IsAbs }}
+  {{ $path := strings.TrimPrefix "assets/" $u.Path }}
+  {{ with resources.Get $path }}
+    {{ $r = . }}
+  {{ else }}
+    {{ with .Page.Resources.GetMatch $path }}{{ $r = . }}{{ end }}
+    {{ if not $r }}
+      {{ with .Page.Resources.GetMatch $u.Path }}{{ $r = . }}{{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ if and $r (eq $r.ResourceType "image") }}
+  {{ $img := $r.Resize "1080x webp q86" }}
+<img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $alt }}" loading="lazy" decoding="async"{{ with $title }} title="{{ . }}"{{ end }}>
+{{ else }}
+<img src="{{ .Destination | safeURL }}" alt="{{ $alt }}"{{ with $title }} title="{{ . }}"{{ end }}>
+{{ end }}

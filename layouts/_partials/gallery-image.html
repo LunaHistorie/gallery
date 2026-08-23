@@ -5,9 +5,9 @@
   {{ $path := strings.TrimPrefix "assets/" . }}
   {{ with resources.Get $path }}
     {{ if eq $kind "hero" }}
-      {{ $out = .Fit "1920x1080 webp q82" }}
+      {{ $out = .Resize "1080x webp q86" }}
     {{ else }}
-      {{ $out = .Resize "720x webp q78" }}
+      {{ $out = .Resize "720x webp q80" }}
     {{ end }}
   {{ end }}
 {{ end }}

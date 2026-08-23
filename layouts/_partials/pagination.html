@@ -1,17 +1,17 @@
 {{ if gt .TotalPages 1 }}
 <nav class="mt-10 flex items-center justify-center gap-1.5" aria-label="Pagination">
   {{ with .Prev }}
-  <a href="{{ .RelPermalink }}" class="grid h-9 place-items-center rounded-lg border border-zinc-200 bg-white px-3 text-sm text-zinc-600 transition-colors hover:border-zinc-300 hover:text-zinc-950">&larr; Prev</a>
+  <a href="{{ .RelPermalink }}" class="grid h-9 place-items-center border border-zinc-200 bg-white px-3 text-sm text-zinc-600 hover:border-zinc-300 hover:text-zinc-950">&larr; Prev</a>
   {{ end }}
   {{ range .Pagers }}
   {{ if eq .PageNumber $.PageNumber }}
-  <span aria-current="page" class="grid h-9 min-w-9 place-items-center rounded-lg bg-zinc-900 px-3 text-sm font-medium text-white">{{ .PageNumber }}</span>
+  <span aria-current="page" class="grid h-9 min-w-9 place-items-center bg-zinc-900 px-3 text-sm font-medium text-white">{{ .PageNumber }}</span>
   {{ else }}
-  <a href="{{ .URL }}" class="grid h-9 min-w-9 place-items-center rounded-lg border border-zinc-200 bg-white px-3 text-sm text-zinc-600 transition-colors hover:border-zinc-300 hover:text-zinc-950">{{ .PageNumber }}</a>
+  <a href="{{ .URL }}" class="grid h-9 min-w-9 place-items-center border border-zinc-200 bg-white px-3 text-sm text-zinc-600 hover:border-zinc-300 hover:text-zinc-950">{{ .PageNumber }}</a>
   {{ end }}
   {{ end }}
   {{ with .Next }}
-  <a href="{{ .RelPermalink }}" class="grid h-9 place-items-center rounded-lg border border-zinc-200 bg-white px-3 text-sm text-zinc-600 transition-colors hover:border-zinc-300 hover:text-zinc-950">Next &rarr;</a>
+  <a href="{{ .RelPermalink }}" class="grid h-9 place-items-center border border-zinc-200 bg-white px-3 text-sm text-zinc-600 hover:border-zinc-300 hover:text-zinc-950">Next &rarr;</a>
   {{ end }}
 </nav>
 {{ end }}

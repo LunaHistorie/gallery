@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://lunahistorie.github.io/gallery/'
 locale = 'en-us'
 title = 'Luna Historie Gallery'
 
@@ -28,5 +28,4 @@ quality = 80
 resampleFilter = 'CatmullRom'
 
 [params]
-description = 'A minimal gallery of digital posters and artwork.'
-footer = 'Built with Hugo and Tailwind CSS.'
+description = 'Selamat datang di Galeri Luna Historie, tempat koleksi desain dan karya seni kita!'

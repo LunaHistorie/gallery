@@ -50,6 +50,14 @@ npm run build       # builds CSS, then the site into public/
 
 4. Set `draft: false` (or remove the line) to publish it.
 
+Images embedded in the post body via markdown (`![alt](...)`) are also automatically
+compressed to fit within 1920x1080 WebP. If the file path contains spaces, wrap the
+destination in angle brackets:
+
+```md
+![Alt text](<assets/gallery/2026_08_23/my poster.png>)
+```
+
 ## Pages
 
 | Route | Layout | Notes |

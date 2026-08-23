@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="{{ site.Language.Lang }}">
 <head>
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
@@ -9,25 +10,39 @@
   <meta property="og:image" content="{{ .Permalink }}">
   {{ end }}
   <meta property="og:title" content="{{ .Title }}">
-  {{ $css := resources.Get "css/app.css" | default (resources.Get "css/main.css") }}
-  {{ $css = $css | minify | fingerprint }}
-  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+
+  <link rel="stylesheet" href="{{ "css/main.css" | relURL }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mozilla+Text:wght@200..700&display=swap" rel="stylesheet">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0GRCKYM7PF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-0GRCKYM7PF');
+  </script>
+
 </head>
 <body class="flex min-h-screen flex-col bg-zinc-50 font-sans text-zinc-900 antialiased">
-  <header class="border-b border-zinc-200 bg-white">
+  <header>
     <nav class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-4">
-      <a href="{{ site.Home.RelPermalink }}" class="text-lg font-semibold tracking-tight">Luna Historie</a>
+      <a href="{{ site.Home.RelPermalink }}" class="text-lg font-semibold tracking-tight">
+        <img src="{{ "/Brand Title (512) invert.png/main.css" | relURL }}" alt="Luna Historie" style="height: 128px;">
+      </a>
       <div class="flex flex-wrap gap-x-5 gap-y-1 text-sm">
-        <a href="{{ site.Home.RelPermalink }}" class="text-zinc-600 transition-colors hover:text-zinc-950">Gallery</a>
-        {{ with site.GetPage "/categories" }}<a href="{{ .RelPermalink }}" class="text-zinc-600 transition-colors hover:text-zinc-950">Categories</a>{{ end }}
-        {{ with site.GetPage "/tags" }}<a href="{{ .RelPermalink }}" class="text-zinc-600 transition-colors hover:text-zinc-950">Tags</a>{{ end }}
-        {{ with site.GetPage "/archive" }}<a href="{{ .RelPermalink }}" class="text-zinc-600 transition-colors hover:text-zinc-950">Archive</a>{{ end }}
-        {{ with site.GetPage "/about" }}<a href="{{ .RelPermalink }}" class="text-zinc-600 transition-colors hover:text-zinc-950">About</a>{{ end }}
+        <a href="{{ site.Home.RelPermalink }}" class="text-zinc-600 hover:text-zinc-950">Gallery</a>
+        {{ with site.GetPage "/categories" }}<a href="{{ .RelPermalink }}" class="text-zinc-600 hover:text-zinc-950">Categories</a>{{ end }}
+        {{ with site.GetPage "/tags" }}<a href="{{ .RelPermalink }}" class="text-zinc-600 hover:text-zinc-950">Tags</a>{{ end }}
+        {{ with site.GetPage "/archive" }}<a href="{{ .RelPermalink }}" class="text-zinc-600 hover:text-zinc-950">Archive</a>{{ end }}
+        {{ with site.GetPage "/about" }}<a href="{{ .RelPermalink }}" class="text-zinc-600 hover:text-zinc-950">About</a>{{ end }}
       </div>
     </nav>
   </header>
 
-  <main class="mx-auto w-full max-w-6xl grow px-4 py-8">
+  <main class="mx-auto w-full grow px-4 py-8">
     {{ block "main" . }}{{ end }}
   </main>
 

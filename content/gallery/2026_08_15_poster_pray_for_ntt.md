@@ -2,6 +2,7 @@
 title: "Pray For NTT"
 date: 2026-08-15
 image: "assets/gallery/2026_08_15/pray for NTT 15 Agustus.png"
+download_url: "https://drive.google.com/drive/folders/10TdZv4-L76fB-Zh-14t-endrB2fjnQyd?usp=drive_link"
 categories:
   - Poster
 tags:
