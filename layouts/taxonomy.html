@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="py-4">
+  <h1 class="text-3xl font-bold tracking-tight">{{ .Title }}</h1>
+  <div class="mt-8 flex flex-wrap gap-3">
+    {{ $taxis := index site.Taxonomies .Data.Plural }}
+    {{ range $taxis.ByCount }}
+    <a href="{{ .Page.RelPermalink }}" class="rounded-full border border-zinc-200 bg-white px-4 py-2 text-sm text-zinc-700 transition-colors hover:border-zinc-900 hover:bg-zinc-900 hover:text-white">
+      {{ .Page.Title }} <span class="ml-1 text-xs opacity-60">{{ .Count }}</span>
+    </a>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

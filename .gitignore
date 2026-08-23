@@ -1,0 +1,6 @@
+node_modules/
+public/
+resources/
+assets/css/app.css
+assets/gallery/*
+.hugo_build.lock

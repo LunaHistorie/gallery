@@ -1,0 +1,32 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = 'Luna Historie Gallery'
+
+[pagination]
+pagerSize = 36
+
+[taxonomies]
+category = 'categories'
+tag = 'tags'
+
+[related]
+includeNewer = true
+threshold = 50
+toLower = false
+size = 6
+
+[[related.indices]]
+name = 'tags'
+weight = 100
+
+[[related.indices]]
+name = 'category'
+weight = 80
+
+[imaging]
+quality = 80
+resampleFilter = 'CatmullRom'
+
+[params]
+description = 'A minimal gallery of digital posters and artwork.'
+footer = 'Built with Hugo and Tailwind CSS.'

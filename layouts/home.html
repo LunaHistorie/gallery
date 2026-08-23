@@ -1,0 +1,18 @@
+{{ define "main" }}
+{{ $pages := where site.RegularPages "Type" "gallery" }}
+{{ $paginator := .Paginate $pages }}
+<div class="py-4">
+  <h1 class="text-3xl font-bold tracking-tight">Gallery</h1>
+  <p class="mt-2 text-sm text-zinc-500">{{ len $pages }} image{{ if ne (len $pages) 1 }}s{{ end }}</p>
+</div>
+{{ if gt (len $pages) 0 }}
+<div class="columns-2 gap-4 sm:columns-3 lg:columns-4">
+  {{ range $paginator.Pages }}
+  {{ partial "card" . }}
+  {{ end }}
+</div>
+{{ partial "pagination" $paginator }}
+{{ else }}
+<p class="py-24 text-center text-sm text-zinc-500">No images yet.</p>
+{{ end }}
+{{ end }}

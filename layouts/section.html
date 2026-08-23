@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="py-4">
+  <h1 class="text-3xl font-bold tracking-tight">{{ .Title }}</h1>
+  <p class="mt-2 text-sm text-zinc-500">{{ len .Pages }} image{{ if ne (len .Pages) 1 }}s{{ end }}</p>
+</div>
+{{ $paginator := .Paginate .Pages }}
+<div class="columns-2 gap-4 sm:columns-3 lg:columns-4">
+  {{ range $paginator.Pages }}
+  {{ partial "card" . }}
+  {{ end }}
+</div>
+{{ partial "pagination" $paginator }}
+{{ end }}

@@ -1,0 +1,15 @@
+{
+  "name": "luna-historie-gallery",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "css": "tailwindcss -i assets/css/main.css -o assets/css/app.css --minify",
+    "css:watch": "tailwindcss -i assets/css/main.css -o assets/css/app.css --watch",
+    "dev": "hugo server",
+    "build": "npm run css && hugo --gc --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  }
+}

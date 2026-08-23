@@ -1,0 +1,20 @@
+{{ $page := . }}
+{{ $img := partial "gallery-image" (dict "page" $page "kind" "thumb") }}
+<a href="{{ $page.RelPermalink }}" class="group mb-4 block break-inside-avoid overflow-hidden border border-zinc-200 bg-white">
+  {{ with $img }}
+  <div class="overflow-hidden">
+    <img 
+      src="{{ .RelPermalink }}"
+      width="{{ .Width }}"
+      height="{{ .Height }}"
+      alt="{{ $page.Title }}"
+      loading="lazy"
+      decoding="async"
+      class="h-auto w-full">
+  </div>
+  {{ end }}
+  <div class="px-3 py-2.5">
+    <h2 class="truncate text-sm font-medium text-zinc-800">{{ $page.Title }}</h2>
+    <p class="mt-0.5 text-xs text-zinc-500">{{ $page.Date.Format "Jan 2, 2006" }}</p>
+  </div>
+</a>

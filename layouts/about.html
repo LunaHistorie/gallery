@@ -1,0 +1,8 @@
+{{ define "main" }}
+<article class="mx-auto max-w-3xl py-4">
+  <h1 class="text-3xl font-bold tracking-tight">{{ .Title }}</h1>
+  <div class="mt-6 space-y-4 leading-relaxed text-zinc-700 [&_a]:underline [&_a]:underline-offset-2 [&_h2]:mt-8 [&_h2]:text-xl [&_h2]:font-semibold [&_li]:my-1 [&_ul]:list-disc [&_ul]:pl-6">
+    {{ .Content }}
+  </div>
+</article>
+{{ end }}

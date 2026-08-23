@@ -1,0 +1,14 @@
+{{ $page := .page }}
+{{ $kind := .kind | default "thumb" }}
+{{ $out := "" }}
+{{ with $page.Params.image }}
+  {{ $path := strings.TrimPrefix "assets/" . }}
+  {{ with resources.Get $path }}
+    {{ if eq $kind "hero" }}
+      {{ $out = .Fit "1920x1080 webp q82" }}
+    {{ else }}
+      {{ $out = .Resize "720x webp q78" }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ return $out }}

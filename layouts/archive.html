@@ -1,0 +1,32 @@
+{{ define "main" }}
+<div class="mx-auto max-w-3xl py-4">
+  <h1 class="text-3xl font-bold tracking-tight">{{ .Title }}</h1>
+  {{ $pages := where site.RegularPages "Type" "gallery" }}
+  {{ if gt (len $pages) 0 }}
+  {{ range $pages.GroupByDate "2006" }}
+  {{ $year := .Key | urlize }}
+  <section class="mt-10 scroll-mt-24">
+    <h2 id="{{ $year }}" class="text-2xl font-bold tracking-tight">{{ .Key }}</h2>
+    {{ range .Pages.GroupByDate "January" }}
+    {{ $month := printf "%s-%s" $year (.Key | urlize) }}
+    <div class="mt-5">
+      <h3 id="{{ $month }}" class="scroll-mt-24 text-xs font-semibold uppercase tracking-wider text-zinc-400">{{ .Key }}</h3>
+      <ul class="mt-3 divide-y divide-zinc-100 overflow-hidden rounded-xl border border-zinc-200 bg-white">
+        {{ range .Pages }}
+        <li>
+          <a href="{{ .RelPermalink }}" class="flex items-baseline justify-between gap-4 px-4 py-3 transition-colors hover:bg-zinc-50">
+            <span class="truncate text-sm font-medium text-zinc-800">{{ .Title }}</span>
+            <time datetime="{{ .Date.Format "2006-01-02" }}" class="shrink-0 text-xs text-zinc-400">{{ .Date.Format "Jan 2" }}</time>
+          </a>
+        </li>
+        {{ end }}
+      </ul>
+    </div>
+    {{ end }}
+  </section>
+  {{ end }}
+  {{ else }}
+  <p class="py-24 text-center text-sm text-zinc-500">Nothing archived yet.</p>
+  {{ end }}
+</div>
+{{ end }}
