@@ -5,10 +5,10 @@ image: "assets/gallery/2026_08_04/Luna poster.png"
 download_url: "https://drive.google.com/drive/folders/1mO4wC-9RA3j1-faydda3VoDz9AnyeqcS?usp=drive_link"
 categories:
   - Mascot
-  - Art
+  - Digital Art
 tags:
   - Mascot
-  - Art
+  - Digital Art
   - Character Design
 ---
 

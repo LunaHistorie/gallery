@@ -5,10 +5,10 @@ image: "assets/gallery/2026_08_05/Alphonse poster.png"
 download_url: "https://drive.google.com/drive/folders/1YxAHhRqmDoZ5dTI2fhtgrEX-T7x8fS0K?usp=drive_link"
 categories:
   - Mascot
-  - Art
+  - Digital Art
 tags:
   - Mascot
-  - Art
+  - Digital Art
   - Character Design
 ---
 

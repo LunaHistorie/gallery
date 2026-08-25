@@ -5,10 +5,10 @@ image: "assets/gallery/2026_08_06/Marrie poster.png"
 download_url: "https://drive.google.com/drive/folders/1XsMBM3rJLVUiuqZZCbTBVsZYhjM2aptq?usp=drive_link"
 categories:
   - Mascot
-  - Art
+  - Digital Art
 tags:
   - Mascot
-  - Art
+  - Digital Art
   - Character Design
 ---
 
