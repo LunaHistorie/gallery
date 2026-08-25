@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sat, 22 Aug 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Tue, 25 Aug 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://lunahistorie.github.io/gallery/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Poster</title>
+				<link>https://lunahistorie.github.io/gallery/categories/poster/</link>
+				<pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/categories/poster/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Art</title>
 				<link>https://lunahistorie.github.io/gallery/categories/art/</link>
@@ -21,17 +28,17 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Poster</title>
-				<link>https://lunahistorie.github.io/gallery/categories/poster/</link>
-				<pubDate>Sat, 22 Aug 2026 00:00:00 +0000</pubDate>
-				<guid>https://lunahistorie.github.io/gallery/categories/poster/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Article</title>
 				<link>https://lunahistorie.github.io/gallery/categories/article/</link>
 				<pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
 				<guid>https://lunahistorie.github.io/gallery/categories/article/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Digital Art</title>
+				<link>https://lunahistorie.github.io/gallery/categories/digital-art/</link>
+				<pubDate>Thu, 06 Aug 2026 00:00:00 +0000</pubDate>
+				<guid>https://lunahistorie.github.io/gallery/categories/digital-art/</guid>
 				<description></description>
 			</item>
 			<item>
